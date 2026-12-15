@@ -52,6 +52,13 @@ const nextConfig: NextConfig = {
         pathname: '/j1e78ujalr/HyelBiz/**',
         search: '?updatedAt=1796992261571',
       },
+      {
+        protocol: 'https',
+        hostname: 'ik.imagekit.io',
+        port: '',
+        pathname: '/j1e78ujalr/HyelBiz/**',
+        search: '?updatedAt=1797311685273',
+      },
     ],
   },
 }
