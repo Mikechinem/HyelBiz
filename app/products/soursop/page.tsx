@@ -146,7 +146,7 @@ export default function SoursopPage() {
               >
                 You want to start tomorrow <strong style={{ background: 'linear-gradient(transparent 68%, rgba(206, 169, 77, 0.28) 68%)' }}>feeling switched on</strong>, then come home able to{' '}
                 <strong style={{ background: 'linear-gradient(transparent 68%, rgba(206, 169, 77, 0.28) 68%)' }}>settle into your own evening</strong>. You can make that transition with a small routine of your own and a cup of{' '}
-                <strong style={{ background: 'linear-gradient(transparent 68%, rgba(206, 169, 77, 0.28) 68%)' }}>HYELBIZ Soursop</strong> as your <strong style={{ background: 'linear-gradient(transparent 68%, rgba(206, 169, 77, 0.28) 68%)' }}>before- or after-work moment</strong>.
+                <strong style={{ background: 'linear-gradient(transparent 68%, rgba(206, 169, 77, 0.28) 68%)' }}>HYELBIZ Soursop Tea</strong> as your <strong style={{ background: 'linear-gradient(transparent 68%, rgba(206, 169, 77, 0.28) 68%)' }}>before- or after-work moment</strong>.
               </p>
             </div>
             </div>
