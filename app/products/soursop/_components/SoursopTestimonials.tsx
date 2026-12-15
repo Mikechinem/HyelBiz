@@ -20,7 +20,7 @@ const testimonials: SoursopTestimonial[] = [
   {
     name: 'Mrs Adeleye, Abuja',
     quote: "Abuja work stress used to leave me drained and heavy, and I don’t like relying on random sleep meds. Since I started taking HYELBIZ Soursop Tea, my body feels stronger, my system is cleaner, and I sleep like a baby. Worth every naira.",
-    image: 'https://ik.imagekit.io/j1e78ujalr/HyelBiz/texxa_RealPaper.png?updatedAt=1797311684927',
+    image: 'https://ik.imagekit.io/j1e78ujalr/HyelBiz/soarteaxzx%20(1).png?updatedAt=1797311684373',
   },
 ]
 
