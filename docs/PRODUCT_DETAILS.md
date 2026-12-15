@@ -23,7 +23,6 @@ No product facts are asserted in this document. Collect and approve these detail
 - [ ] Preparation/directions for use, supported by approved label
 - [ ] Storage instructions, expiry/shelf-life, batch/lot details, and warnings
 - [ ] Contraindications, interactions, pregnancy/nursing guidance, and age restrictions if applicable and substantiated
-- [ ] Approved indications or permitted food claims, with substantiation and applicable approvals
 - [ ] Required caution statements/disclaimers, if any
 
 ## Regulatory and content assets

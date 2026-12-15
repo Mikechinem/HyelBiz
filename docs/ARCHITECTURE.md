@@ -25,7 +25,7 @@ lib/
 
 - `/products/[slug]` is the intended reusable product-detail route; `/products/soursop` is scaffolded as the first planned product route.
 - A product page may eventually use a listicle, genuine advertorial/story, or preference-based quiz. The format is undecided and must be selected before page implementation.
-- Ordering UI and product information will only be added after product facts, legal classification, claims, and fulfillment requirements are confirmed.
+- Ordering UI and product information will only be added after product facts, legal classification, and fulfillment requirements are confirmed.
 
 ## Current order flow (draft configuration)
 

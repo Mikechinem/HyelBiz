@@ -1,6 +1,6 @@
 # HYELBIZ
 
-HYELBIZ is a health-niche online store. The project is being prepared for a multi-product storefront, with a Soursop herbal tea product page planned as the first product experience. This repository currently contains only the application foundation and implementation notes; it does not contain a finished store, product claims, ordering, payments, or tracking integrations.
+HYELBIZ is a health-niche online store. The project is being prepared for a multi-product storefront, with a Soursop herbal tea product page planned as the first product experience. This repository currently contains the application foundation and implementation notes; it does not contain a finished store, payment system, or tracking integrations.
 
 ## Stack
 
@@ -24,7 +24,7 @@ The current routes are intentionally plain scaffold placeholders. No order submi
 ```text
 app/                 App Router pages and global styles
 components/          Shared UI components (future)
-docs/                Architecture, product intake, guardrails, and phases
+docs/                Architecture, product intake, project notes, and phases
 lib/analytics/       Provider-neutral analytics event types and stub
 lib/orders/          Provider-neutral order types and stub
 lib/products/        Product types and TODO product data
@@ -40,7 +40,7 @@ See [docs/IMPLEMENTATION_PLAN.md](docs/IMPLEMENTATION_PLAN.md) for the staged pl
 4. Spreadsheet order routing
 5. TikTok Pixel and Meta Pixel setup
 
-The landing-page format (listicle, advertorial/story, or preference-based quiz) remains undecided. No copy, product imagery, pricing, claims, or format has been created here.
+The landing-page format (listicle, advertorial/story, or preference-based quiz) remains undecided.
 
 ## Brand palette
 

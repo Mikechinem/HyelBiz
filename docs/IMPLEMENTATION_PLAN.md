@@ -13,8 +13,8 @@
 - [x] Create a letter-style draft page and reusable order form with the user-supplied offer prices.
 - [x] Add the supplied images and keep the draft out of search indexing.
 - [ ] Add testimonials only after the user supplies them and they are approved for use.
-- [ ] Confirm product facts, legal classification, registrations, applicable approvals, and approved claims before publication.
-- Do not infer price, pack size, ingredients, directions, benefits, indications, or status.
+- [ ] Confirm product facts, legal classification, registrations, and applicable approvals before publication.
+- Do not infer price, pack size, ingredients, directions, or status.
 
 ## Phase 3 — Multi-product storefront (separate request)
 

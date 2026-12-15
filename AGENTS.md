@@ -5,7 +5,7 @@
 - This repository is a scaffold for a future multi-product HYELBIZ storefront.
 - Do not treat placeholder routes, product fields, order contracts, or analytics events as completed features.
 - Use the spelling **Soursop** consistently.
-- Do not invent product ingredients, plant part, price, pack size, images, instructions, benefits, approved indications, registration, or compliance status. Keep unknowns as TODOs until confirmed.
+- Do not invent product ingredients, plant part, price, pack size, images, instructions, registration, or compliance status. Keep unknowns as TODOs until confirmed.
 - Preserve the staged boundaries in `docs/IMPLEMENTATION_PLAN.md`. Do not build later phases without the corresponding request.
 
 ## Development
@@ -19,10 +19,8 @@
 - Before adding code that depends on a library, framework, SDK, API, CLI, or cloud service, fetch current documentation with Context7 as described in the workspace instructions.
 - Do not add or run tests unless the user asks for testing or verification.
 
-## Health and regulatory content
+## Regulatory status
 
-- Read `docs/CLAIMS_AND_COMPLIANCE.md` before creating public product or advertising content.
-- Do not make medical, therapeutic, prevention, cure, safety, or efficacy claims without confirmed evidence and appropriate regulatory review/approval.
 - Confirm how the product is classified and what registrations, labeling, and advertising approvals apply before publishing or selling.
 
 <!-- BEGIN:nextjs-agent-rules -->

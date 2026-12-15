@@ -144,7 +144,7 @@ export default function ProductOrderForm({ config }: Props) {
   }
 
   return (
-    <form className="product-order-form" onSubmit={handleSubmit} noValidate>
+    <form className="product-order-form" id="soursop-order-form" onSubmit={handleSubmit} noValidate>
       <fieldset className="offer-options">
         <legend>{config.formCopy.chooseOffer}</legend>
         {config.offers.map((offer) => (
